@@ -4,10 +4,13 @@ ALLOW_DIR := allow
 CLAUDE_OUTPUT  := settings.json
 OPENCODE_OUTPUT := opencode.json
 
-.PHONY: all claude opencode clean help FORCE
+.PHONY: all build claude opencode clean help FORCE
 
 ## all: clean and regenerate all agent configs
 all: clean claude opencode
+
+## build: merge all allow lists into settings.json
+build: claude
 
 ## claude: merge all allow lists into settings.json
 claude: $(CLAUDE_OUTPUT)
