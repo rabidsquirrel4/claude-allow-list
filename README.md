@@ -46,13 +46,13 @@ That said, you are still giving an AI permission to run these commands autonomou
 
 ## Usage
 
-**Build the merged `settings.json`:**
+**Build the merged configs:**
 
 ```bash
 make build
 ```
 
-This strips JSONC comments and merges all allow files into a single valid `settings.json`.
+This strips JSONC comments and merges all allow files into `settings.json` (Claude Code) and `opencode.json` (opencode). To build only one of them, run `make claude` or `make opencode`. Building requires `make` and `jq`.
 
 **Add to your Claude config:**
 

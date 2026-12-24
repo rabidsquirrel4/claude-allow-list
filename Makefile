@@ -6,10 +6,13 @@ OPENCODE_OUTPUT := opencode.json
 
 SOURCES := $(wildcard $(ALLOW_DIR)/*.jsonc)
 
-.PHONY: all claude opencode clean help
+.PHONY: all build claude opencode clean help
 
 ## all: clean and regenerate all agent configs
 all: clean claude opencode
+
+## build: regenerate any out-of-date agent configs
+build: claude opencode
 
 ## claude: merge all allow lists into settings.json
 claude: $(CLAUDE_OUTPUT)
