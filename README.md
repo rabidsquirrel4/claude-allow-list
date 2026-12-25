@@ -26,22 +26,22 @@ That said, you are still giving an AI permission to run these commands autonomou
 
 | File | Coverage |
 |---|---|
-| `shell-readonly.jsonc` | Core Unix utilities — awk, cat, grep, curl, diff, stat, lsof, ss, openssl, git (read-only), etc. |
-| `git.jsonc` | Comprehensive read-only git — log, diff, blame, stash list, for-each-ref, reflog show, and more |
-| `docker.jsonc` | Docker inspect, logs, ps, stats, compose config, swarm inspection |
-| `kubectl.jsonc` | Kubernetes get/describe/logs/top/diff + Helm list/get/show/template/lint |
-| `terraform.jsonc` | Terraform, OpenTofu, and Terragrunt — plan, validate, show, output, state list |
-| `gh.jsonc` | GitHub CLI — PRs, issues, runs, workflows, releases, search, secrets list |
-| `aws.jsonc` | AWS CLI read-only — EC2, EKS, ECS, S3, IAM, Lambda, RDS, CloudWatch, Route53, and more |
-| `gcloud.jsonc` | GCP CLI read-only — GCE, GKE, Cloud Run, IAM, SQL, Storage, DNS, Logging, and more |
-| `azure.jsonc` | Azure CLI read-only — VMs, AKS, Networking, Storage, RBAC, Key Vault, Monitor, and more |
-| `os-package-management.jsonc` | apt, dnf, yum, pacman, brew, apk, snap, flatpak — query only |
-| `lang-package-management.jsonc` | pip, npm, yarn, cargo, go, mvn, gradle, gem, composer, and more — query only |
-| `database-clis.jsonc` | psql, mysqladmin, redis-cli (safe commands), pg_isready, Kafka inspection |
-| `observability.jsonc` | promtool, amtool, logcli, otelcol, grafana-cli, vector, fluent-bit |
-| `vault.jsonc` | HashiCorp Vault — read, list, kv get, policy/auth/secrets inspection |
 | `ansible.jsonc` | ansible-playbook (--check/--syntax-check only), ansible-doc, ansible-inventory, ansible-lint |
+| `aws.jsonc` | AWS CLI read-only — EC2, EKS, ECS, S3, IAM, Lambda, RDS, CloudWatch, Route53, and more |
+| `azure.jsonc` | Azure CLI read-only — VMs, AKS, Networking, Storage, RBAC, Key Vault, Monitor, and more |
+| `database-clis.jsonc` | psql, mysqladmin, redis-cli (safe commands), pg_isready, Kafka inspection |
+| `docker.jsonc` | Docker inspect, logs, ps, stats, compose config, swarm inspection |
+| `gcloud.jsonc` | GCP CLI read-only — GCE, GKE, Cloud Run, IAM, SQL, Storage, DNS, Logging, and more |
+| `gh.jsonc` | GitHub CLI — PRs, issues, runs, workflows, releases, search, secrets list |
+| `git.jsonc` | Comprehensive read-only git — log, diff, blame, stash list, for-each-ref, reflog show, and more |
+| `kubectl.jsonc` | Kubernetes get/describe/logs/top/diff + Helm list/get/show/template/lint |
+| `lang-package-management.jsonc` | pip, npm, yarn, cargo, go, mvn, gradle, gem, composer, and more — query only |
+| `observability.jsonc` | promtool, amtool, logcli, otelcol, grafana-cli, vector, fluent-bit |
+| `os-package-management.jsonc` | apt, dnf, yum, pacman, brew, apk, snap, flatpak — query only |
+| `shell-readonly.jsonc` | Core Unix utilities — awk, cat, grep, curl, diff, stat, lsof, ss, openssl, git (read-only), etc. |
 | `systemd.jsonc` | systemctl (read-only), journalctl, systemd-analyze, timedatectl, resolvectl |
+| `terraform.jsonc` | Terraform, OpenTofu, and Terragrunt — plan, validate, show, output, state list |
+| `vault.jsonc` | HashiCorp Vault — read, list, kv get, policy/auth/secrets inspection |
 | `version-managers.jsonc` | nvm, pyenv, rbenv, asdf, mise, rustup, volta, fnm — list/show only |
 
 ## Usage
