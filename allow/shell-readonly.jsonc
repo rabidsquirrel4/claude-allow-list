@@ -2,7 +2,10 @@
   "permissions": {
     "allow": [
       // Text processing
+      "Bash(ack:*)",
+      "Bash(ag:*)",
       "Bash(awk:*)",
+      "Bash(bat:*)",
       "Bash(cat:*)",
       "Bash(column:*)",
       "Bash(comm:*)",
@@ -16,8 +19,12 @@
       "Bash(grep:*)",
       "Bash(head:*)",
       "Bash(join:*)",
+      "Bash(jq:*)",
+      "Bash(less:*)",
+      "Bash(more:*)",
       "Bash(od:*)",
       "Bash(paste:*)",
+      "Bash(printf:*)",
       "Bash(rg:*)",
       "Bash(sort:*)",
       "Bash(strings:*)",
@@ -30,19 +37,27 @@
 
       // Filesystem & metadata
       "Bash(basename:*)",
+      "Bash(cal:*)",
       "Bash(cmp:*)",
       "Bash(date:*)",
       "Bash(df:*)",
       "Bash(dirname:*)",
       "Bash(du:*)",
+      "Bash(eza:*)",
       "Bash(ls:*)",
       "Bash(realpath:*)",
       "Bash(stat:*)",
       "Bash(tree:*)",
       "Bash(type:*)",
 
+      // Code statistics
+      "Bash(cloc:*)",
+      "Bash(scc:*)",
+      "Bash(tokei:*)",
+
       // Process & system info
       "Bash(env:*)",
+      "Bash(free:*)",
       "Bash(hostname:*)",
       "Bash(id:*)",
       "Bash(lsof:*)",
@@ -66,6 +81,7 @@
       "Bash(whois:*)",
 
       // Help & documentation
+      "Bash(man:*)",
       "Bash(whatis:*)",
       "Bash(whereis:*)",
       "Bash(which:*)",

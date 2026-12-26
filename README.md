@@ -8,7 +8,7 @@ Claude Code asks for your approval before running every bash command. This is a 
 
 Approving each of these individually is constant friction. Over time you accumulate a long tail of one-off approvals scattered across multiple `settings.json` files with no structure or rationale behind them.
 
-**This repo solves that.** It provides a single, well-organized `settings.json` you can drop into your Claude config and immediately stop being prompted for 1,000+ commands that have no business requiring approval.
+**This repo solves that.** It provides a single, well-organized `settings.json` you can drop into your Claude config and immediately stop being prompted for hundreds of commands that have no business requiring approval.
 
 ## What "Safe" Means Here
 
@@ -22,7 +22,10 @@ That said, you are still giving an AI permission to run these commands autonomou
 
 ## Coverage
 
-17 allow files, 1,184 rules:
+17 allow files, 1,200 unique rules, split across two folders:
+
+- `allow/`: 7 files, 457 unique rules. `make build` includes these.
+- `not-included-allow/`: 10 files, 743 rules. `make build` ignores these; move a file into `allow/` to include it.
 
 | File | Coverage |
 |---|---|
@@ -38,8 +41,8 @@ That said, you are still giving an AI permission to run these commands autonomou
 | `lang-package-management.jsonc` | pip, npm, yarn, cargo, go, mvn, gradle, gem, composer, and more — query only |
 | `observability.jsonc` | promtool, amtool, logcli, otelcol, grafana-cli, vector, fluent-bit |
 | `os-package-management.jsonc` | apt, dnf, yum, pacman, brew, apk, snap, flatpak — query only |
-| `shell-readonly.jsonc` | Core Unix utilities — awk, cat, grep, curl, diff, stat, lsof, ss, openssl, git (read-only), etc. |
-| `systemd.jsonc` | systemctl (read-only), journalctl, systemd-analyze, timedatectl, resolvectl |
+| `shell-readonly.jsonc` | Core Unix utilities — awk, cat, grep, jq, diff, stat, lsof, ss, man, openssl, git (read-only), code counters (cloc, scc, tokei), etc. |
+| `systemd.jsonc` | systemctl (read-only, including `--user` status/list-units), journalctl, systemd-analyze, timedatectl, resolvectl |
 | `terraform.jsonc` | Terraform, OpenTofu, and Terragrunt — plan, validate, show, output, state list |
 | `vault.jsonc` | HashiCorp Vault — read, list, kv get, policy/auth/secrets inspection |
 | `version-managers.jsonc` | nvm, pyenv, rbenv, asdf, mise, rustup, volta, fnm — list/show only |
@@ -76,7 +79,7 @@ make clean && make build
 
 ## Customization
 
-Each allow file is independent. To exclude a category (e.g. you don't use Azure), simply don't use those rules — the Makefile picks up all `*.jsonc` files in `allow/`, so you can delete or rename any file you don't need before building.
+Each allow file is independent. To exclude a category (e.g. you don't use Azure), simply don't use those rules — the Makefile picks up all `*.jsonc` files in `allow/`, so you can move any file you don't need into `not-included-allow/` before building.
 
 To add your own rules, create a new `.jsonc` file in `allow/` following the same format and run `make build`.
 

@@ -18,6 +18,8 @@
       "Bash(systemctl cat:*)",
       "Bash(systemctl help:*)",
       "Bash(systemctl get-default:*)",
+      "Bash(systemctl --user status:*)",
+      "Bash(systemctl --user list-units:*)",
 
       // ── journalctl (read-only log viewer) ─────────────────────────────────
 
