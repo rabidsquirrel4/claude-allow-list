@@ -22,10 +22,10 @@ That said, you are still giving an AI permission to run these commands autonomou
 
 ## Coverage
 
-17 allow files, 1,200 unique rules, split across two folders:
+18 allow files, 1,207 unique rules, split across two folders:
 
-- `allow/`: 7 files, 457 unique rules. `make build` includes these.
-- `not-included-allow/`: 10 files, 743 rules. `make build` ignores these; move a file into `allow/` to include it.
+- `allow/`: 9 files, 515 unique rules. `make build` includes these.
+- `not-included-allow/`: 9 files, 692 rules. `make build` ignores these; move a file into `allow/` to include it.
 
 | File | Coverage |
 |---|---|
@@ -37,6 +37,7 @@ That said, you are still giving an AI permission to run these commands autonomou
 | `gcloud.jsonc` | GCP CLI read-only — GCE, GKE, Cloud Run, IAM, SQL, Storage, DNS, Logging, and more |
 | `gh.jsonc` | GitHub CLI — PRs, issues, runs, workflows, releases, search, secrets list |
 | `git.jsonc` | Comprehensive read-only git — log, diff, blame, stash list, for-each-ref, reflog show, and more |
+| `hpc-ml.jsonc` | Slurm (squeue, sacct, sinfo, scontrol show), nvidia-smi, Hugging Face `hf auth whoami` |
 | `kubectl.jsonc` | Kubernetes get/describe/logs/top/diff + Helm list/get/show/template/lint |
 | `lang-package-management.jsonc` | pip, npm, yarn, cargo, go, mvn, gradle, gem, composer, and more — query only |
 | `observability.jsonc` | promtool, amtool, logcli, otelcol, grafana-cli, vector, fluent-bit |

@@ -43,6 +43,7 @@
       "Bash(df:*)",
       "Bash(dirname:*)",
       "Bash(du:*)",
+      "Bash(exa:*)",
       "Bash(eza:*)",
       "Bash(ls:*)",
       "Bash(realpath:*)",

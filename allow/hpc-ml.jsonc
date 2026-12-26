@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      // ── Slurm (queue, accounting & cluster info, read-only) ───────────────
+      // scontrol: show only — other subcommands (update, hold, requeue) modify state
+
+      "Bash(sacct:*)",
+      "Bash(scontrol show:*)",
+      "Bash(sinfo:*)",
+      "Bash(squeue:*)",
+
+      // ── NVIDIA GPUs ───────────────────────────────────────────────────────
+      // Flags that change GPU settings (e.g. --gpu-reset, -pl) require root
+
+      "Bash(nvidia-smi:*)",
+
+      // ── Hugging Face ──────────────────────────────────────────────────────
+
+      "Bash(hf auth whoami:*)"
+    ]
+  }
+}
