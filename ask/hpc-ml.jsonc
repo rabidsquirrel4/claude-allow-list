@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "ask": [
+      // ── Slurm ─────────────────────────────────────────────────────────────
+
+      "Bash(scancel *)",
+
+      // ── Hugging Face Hub (changes remote repositories) ────────────────────
+
+      "Bash(hf upload *)",
+      "Bash(hf repo create *)",
+      "Bash(hf repo delete *)"
+    ]
+  }
+}

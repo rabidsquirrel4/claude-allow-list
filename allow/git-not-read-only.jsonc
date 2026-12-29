@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      // ── NOT read-only: these commands modify the local repository ─────────
+
+      // Create and switch to a new branch
+      "Bash(git checkout -b:*)",
+
+      // Move or rename tracked files
+      "Bash(git mv:*)"
+    ]
+  }
+}

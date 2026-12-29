@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "ask": [
+      // ── Recursive delete (deny/filesystem.jsonc blocks the worst cases) ───
+
+      "Bash(rm -rf *)"
+    ]
+  }
+}

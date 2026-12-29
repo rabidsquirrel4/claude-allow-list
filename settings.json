@@ -230,6 +230,7 @@
       "Bash(git check-attr:*)",
       "Bash(git check-ignore:*)",
       "Bash(git check-mailmap:*)",
+      "Bash(git checkout -b:*)",
       "Bash(git config --get-all:*)",
       "Bash(git config --get-regexp:*)",
       "Bash(git config --get-urlmatch:*)",
@@ -250,6 +251,7 @@
       "Bash(git ls-remote:*)",
       "Bash(git ls-tree:*)",
       "Bash(git merge-base:*)",
+      "Bash(git mv:*)",
       "Bash(git name-rev:*)",
       "Bash(git notes list:*)",
       "Bash(git notes show:*)",
@@ -394,6 +396,8 @@
       "Bash(pyenv version:*)",
       "Bash(pyenv versions:*)",
       "Bash(pyenv which:*)",
+      "Bash(pytest:*)",
+      "Bash(python -m pytest:*)",
       "Bash(rbenv global:*)",
       "Bash(rbenv local:*)",
       "Bash(rbenv shims:*)",
@@ -516,6 +520,38 @@
       "Bash(yum list:*)",
       "Bash(yum repolist:*)",
       "Bash(yum search:*)"
+    ],
+    "ask": [
+      "Bash(git clean *)",
+      "Bash(git push *)",
+      "Bash(git reset --hard *)",
+      "Bash(hf repo create *)",
+      "Bash(hf repo delete *)",
+      "Bash(hf upload *)",
+      "Bash(rm -rf *)",
+      "Bash(scancel *)",
+      "Edit(/checkpoints/**)",
+      "Edit(/data/**)"
+    ],
+    "deny": [
+      "Bash(chmod 777 *)",
+      "Bash(chown -R *)",
+      "Bash(curl * | bash)",
+      "Bash(curl * | sh)",
+      "Bash(dd if=* of=/dev/*)",
+      "Bash(eval *)",
+      "Bash(mkfs *)",
+      "Bash(rm -rf $HOME)",
+      "Bash(rm -rf /)",
+      "Bash(rm -rf /*)",
+      "Bash(rm -rf ~)",
+      "Bash(sudo rm -rf *)",
+      "Bash(wget * | bash)",
+      "Bash(wget * | sh)",
+      "Read(/**/.env)",
+      "Read(/.env)",
+      "Read(~/.cache/huggingface/token)",
+      "Read(~/.ssh/**)"
     ]
   }
 }

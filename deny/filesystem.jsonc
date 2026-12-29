@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "deny": [
+      // ── Recursive delete of root or home ──────────────────────────────────
+      // "rm -rf /*" also matches every absolute path, e.g. rm -rf /tmp/foo
+
+      "Bash(rm -rf /)",
+      "Bash(rm -rf /*)",
+      "Bash(rm -rf ~)",
+      "Bash(rm -rf $HOME)",
+      "Bash(sudo rm -rf *)",
+
+      // ── Permissions & ownership ───────────────────────────────────────────
+
+      "Bash(chmod 777 *)",
+      "Bash(chown -R *)",
+
+      // ── Disks & devices ───────────────────────────────────────────────────
+
+      "Bash(mkfs *)",
+      "Bash(dd if=* of=/dev/*)"
+    ]
+  }
+}

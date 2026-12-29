@@ -231,6 +231,7 @@
       "git check-attr*": "allow",
       "git check-ignore*": "allow",
       "git check-mailmap*": "allow",
+      "git checkout -b*": "allow",
       "git config --get-all*": "allow",
       "git config --get-regexp*": "allow",
       "git config --get-urlmatch*": "allow",
@@ -251,6 +252,7 @@
       "git ls-remote*": "allow",
       "git ls-tree*": "allow",
       "git merge-base*": "allow",
+      "git mv*": "allow",
       "git name-rev*": "allow",
       "git notes list*": "allow",
       "git notes show*": "allow",
@@ -395,6 +397,8 @@
       "pyenv version*": "allow",
       "pyenv versions*": "allow",
       "pyenv which*": "allow",
+      "pytest*": "allow",
+      "python -m pytest*": "allow",
       "rbenv global*": "allow",
       "rbenv local*": "allow",
       "rbenv shims*": "allow",
@@ -516,7 +520,39 @@
       "yum info*": "allow",
       "yum list*": "allow",
       "yum repolist*": "allow",
-      "yum search*": "allow"
+      "yum search*": "allow",
+      "git clean *": "ask",
+      "git push *": "ask",
+      "git reset --hard *": "ask",
+      "hf repo create *": "ask",
+      "hf repo delete *": "ask",
+      "hf upload *": "ask",
+      "rm -rf *": "ask",
+      "scancel *": "ask",
+      "chmod 777 *": "deny",
+      "chown -R *": "deny",
+      "curl * | bash": "deny",
+      "curl * | sh": "deny",
+      "dd if=* of=/dev/*": "deny",
+      "eval *": "deny",
+      "mkfs *": "deny",
+      "rm -rf $HOME": "deny",
+      "rm -rf /": "deny",
+      "rm -rf /*": "deny",
+      "rm -rf ~": "deny",
+      "sudo rm -rf *": "deny",
+      "wget * | bash": "deny",
+      "wget * | sh": "deny"
+    },
+    "edit": {
+      "checkpoints/**": "ask",
+      "data/**": "ask"
+    },
+    "read": {
+      "**/.env": "deny",
+      ".env": "deny",
+      "~/.cache/huggingface/token": "deny",
+      "~/.ssh/**": "deny"
     }
   }
 }

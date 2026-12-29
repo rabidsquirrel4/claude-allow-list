@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "ask": [
+      // ── Publishes commits ─────────────────────────────────────────────────
+
+      "Bash(git push *)",
+
+      // ── Discards uncommitted work ─────────────────────────────────────────
+
+      "Bash(git reset --hard *)",
+      "Bash(git clean *)"
+    ]
+  }
+}

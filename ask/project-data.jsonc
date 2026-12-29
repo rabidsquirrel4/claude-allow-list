@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "ask": [
+      // ── Datasets & model checkpoints ──────────────────────────────────────
+      // A single leading / means the project root, not the filesystem root
+
+      "Edit(/data/**)",
+      "Edit(/checkpoints/**)"
+    ]
+  }
+}

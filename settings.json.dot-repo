@@ -198,7 +198,7 @@
             "Bash(git check-ignore:*)",
             "Bash(git check-mailmap:*)",
             "Bash(git config --get-all:*)",
-            "Bash(git config --get-regex:*)",
+            "Bash(git config --get-regexp:*)",
             "Bash(git config --get-urlmatch:*)",
             "Bash(git config --get:*)",
             "Bash(git config --list:*)",

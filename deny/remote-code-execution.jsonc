@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "deny": [
+      // ── Piping downloads into a shell ─────────────────────────────────────
+
+      "Bash(curl * | bash)",
+      "Bash(curl * | sh)",
+      "Bash(wget * | bash)",
+      "Bash(wget * | sh)",
+
+      // ── Evaluating strings as code ────────────────────────────────────────
+
+      "Bash(eval *)"
+    ]
+  }
+}
